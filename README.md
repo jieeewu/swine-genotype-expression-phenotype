@@ -84,7 +84,7 @@ You can also download the `PrediXcanAssociation.py` and `Predict.py` scripts fro
 ### Output Files
 
 1. `${tissue}_prediction_output.txt`: Individual-level genetically predicted gene expression matrix.
-2. 2. `${tissue}_prediction_summary_output.txt`: Prediction performance information including number of SNPs used for each gene.
+2. `${tissue}_prediction_summary_output.txt`: Prediction performance information including number of SNPs used for each gene.
 3. `${tissue}_${pheno}_association.txt`: Association between genetically predicted expression and phenotype.
 
 ### Running the Shell Script
