@@ -144,7 +144,6 @@ https://github.com/jieeewu/swine-genotype-expression-phenotype
 - **Previously published datasets**:
   - PigGTEx data: [PigGTEx portal](https://piggtex.farmgtex.org/)
   - Pig eQTL summary statistics from Crespo-Piazuelo et al.: [GigaDB database](https://gigadb.org/dataset/102388)
-- **Source data**: provided with this paper.
 
 ## Citation
 
