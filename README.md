@@ -147,7 +147,7 @@ https://github.com/jieeewu/swine-genotype-expression-phenotype
 
 ## Citation
 
-If you use the data, pipeline, or code in this work, please cite our manuscript and the archived code:
+**If you use the data, pipeline, or code in this work, please cite our manuscript and the archived code:**
 
 **Publication:**
 Jie Wu*, Fanming Meng*, Ming Yang*, Zebin Zhang*, Enqin Zheng, Zhanwei Zhuang, Shenping Zhou, Cineng Xu, Yibin Qiu, Donglin Ruan, Jianping Quan, Rongrong Ding, ..., Wen Huang#, Jie Yang#, Zhenfang Wu#. Integrative systems genetics analysis advances elucidation of the genetic basis of complex traits in pigs. *Nature Communications*, 2026. https://www.nature.com/articles/s41467-026-80855-4
