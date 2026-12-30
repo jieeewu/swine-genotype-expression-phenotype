@@ -134,11 +134,21 @@ done
 The source code is available at:
 https://github.com/jieeewu/swine-genotype-expression-phenotype
 
+## Data Availability
 
+- **Whole-genome resequencing raw data**: GSA, accession code [CRA051330](https://ngdc.cncb.ac.cn/gsa/browse/CRA051330)
+- **RNA sequencing raw data**: GSA, accession code [CRA053398](https://ngdc.cncb.ac.cn/gsa/browse/CRA053398)
+- **Processed gene expression data**: OMIX, accession code [OMIX007185](https://ngdc.cncb.ac.cn/omix/release/OMIX007185)
+- **Phenotype data**: OMIX, accession code [OMIX007602](https://ngdc.cncb.ac.cn/omix/release/OMIX007602)
+- **GWAS summary statistics**: GVM, accession code [GVP000090](https://bigd.big.ac.cn/gvm/getProjectFile?t=9bcf1b21)
+- **Previously published datasets**:
+  - PigGTEx data: [PigGTEx portal](https://piggtex.farmgtex.org/)
+  - Pig eQTL summary statistics from Crespo-Piazuelo et al.: [GigaDB database](https://gigadb.org/dataset/102388)
+- **Source data**: provided with this paper.
 
 ## Citation
 
-If you use this pipeline, database or code in your work, please cite our manuscript and the archived code:
+If you use the data, pipeline, or code in this work, please cite our manuscript and the archived code:
 
 **Publication:**
 Jie Wu*, Fanming Meng*, Ming Yang*, Zebin Zhang*, Enqin Zheng, Zhanwei Zhuang, Shenping Zhou, Cineng Xu, Yibin Qiu, Donglin Ruan, Jianping Quan, Rongrong Ding, ..., Wen Huang#, Jie Yang#, Zhenfang Wu#. Integrative systems genetics analysis advances elucidation of the genetic basis of complex traits in pigs. *Nature Communications*, 2026. https://www.nature.com/articles/s41467-026-80855-4
